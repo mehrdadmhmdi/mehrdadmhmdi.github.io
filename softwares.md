@@ -127,6 +127,23 @@ permalink: /Software/
         </div>
       </details>
     </li>
+    <li class="software-card">
+      <p class="software-title"><b>Distributional Registration for Dynamic Risk Prediction (DReg)</b></p>
+
+      <details class="software-details">
+        <summary>Info</summary>
+        <div class="software-info">
+          <b>Dynamic Risk Prediction with an Unknown Time Origin - Biomarker-Based Age Calibration<br>
+          R package (requires R ≥3.5.0).</b>
+
+          <div class="software-links">
+            <a class="pill" href="https://github.com/mehrdadmhmdi/DReg" target="_blank" rel="noopener noreferrer">
+              DReg Repository
+            </a>
+          </div>
+        </div>
+      </details>
+    </li>
   </ul>
 </section>
 
