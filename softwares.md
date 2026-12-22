@@ -117,7 +117,7 @@ permalink: /Software/
         <summary>Info</summary>
         <div class="software-info">
           <b>Offline Multi-Dimensional Distributional RL - RKHS Mean Embedding Estimation<br>
-          Works on Linux/macOS/Windows (requires GPU, Python ≥3.9, git, and pip).</b>
+          Works on Linux/macOS/Windows (requires GPU, Python ≥3.10, git, and pip).</b>
 
           <div class="software-links">
             <a class="pill" href="https://github.com/mehrdadmhmdi/ke-drl" target="_blank" rel="noopener noreferrer">
