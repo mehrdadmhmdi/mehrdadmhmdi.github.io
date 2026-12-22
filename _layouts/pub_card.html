@@ -21,6 +21,7 @@
   {%- endif -%}
 
   {%- assign ref = ref
+      | replace: '[Unpublished manuscript].', ''
       | replace: '(Published)', ''
       | replace: 'Published', ''
       | replace: '  ', ' '
