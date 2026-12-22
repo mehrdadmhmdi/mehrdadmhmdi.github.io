@@ -19,17 +19,17 @@ permalink: /news/
   .news-filter select {
     display: inline-block;
     padding: .35rem .6rem;
-    border: 1px solid rgba(255,255,255,.18);
+    border: 1px solid rgba(128,128,128,.4);
     border-radius: 999px;
     color: rgba(255,95,5,.92);
-    background: rgba(255,255,255,.04);
+    background: rgba(128,128,128,.08);
     font: inherit;
     cursor: pointer;
   }
 
   .news-filter select:hover,
   .news-filter select:focus {
-    border-color: rgba(255,255,255,.35);
+    border-color: rgba(128,128,128,.75);
     outline: none;
   }
 

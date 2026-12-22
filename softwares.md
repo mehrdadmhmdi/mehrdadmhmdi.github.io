@@ -21,12 +21,12 @@ permalink: /Software/
     text-decoration:none;
     font-size:.75rem;
     color: rgba(255,95,5,.92);          /* text color */
-    background: rgba(255,255,255,.04);     /* optional */
-    border-color: rgba(255,255,255,.18);   /* optional */
+    background: rgba(128,128,128,.08);     /* optional */
+    border-color: rgba(128,128,128,.4);   /* optional */
   }
 .software-nav a:hover{
-  color: #fff;
-  border-color: rgba(255,255,255,.35);
+  color: inherit;
+  border-color: rgba(128,128,128,.75);
   border:1.5px;
 }
 .software-nav a:visited{ color: rgba(255,95,5,.92); } /* avoid purple */

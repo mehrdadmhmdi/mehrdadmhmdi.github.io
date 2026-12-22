@@ -21,12 +21,12 @@ permalink: /Research/
     text-decoration:none;
     font-size:.75rem;
     color: rgba(255,95,5,.92);
-    background: rgba(255,255,255,.04);
-    border-color: rgba(255,255,255,.18);
+    background: rgba(128,128,128,.08);
+    border-color: rgba(128,128,128,.4);
   }
   .research-nav a:hover{
-    color: #fff;
-    border-color: rgba(255,255,255,.35);
+    color: inherit;
+    border-color: rgba(128,128,128,.75);
     border:1.5px;
   }
   .research-nav a:visited{ color: rgba(255,95,5,.92); }
@@ -36,7 +36,7 @@ permalink: /Research/
   .research-section h1{ color: rgba(255,95,5,.92); }
   .research-section h2,
   .research-section h3{ color:#7aa6ff; margin:.3rem 0 .6rem 0; }
-  .research-section h4{ color:rgba(255,255,255,.92); margin:.85rem 0 .45rem 0; font-weight:600; }
+  .research-section h4{ color:inherit; margin:.85rem 0 .45rem 0; font-weight:600; }
 
   /* Divider */
   .research-divider{margin:1.25rem 0;border:none;border-top:1px solid rgba(0,0,0,.15)}
@@ -62,17 +62,17 @@ permalink: /Research/
     display:inline-flex;
     align-items:center;
     padding:.28rem .6rem;
-    border:1px solid rgba(255,255,255,.18);
+    border:1px solid rgba(128,128,128,.4);
     border-radius:999px;
     text-decoration:none;
     font-size:.9rem;
 
     /* make Abstract and Manuscript same color */
-    color: rgba(255,255,255,0.9);
-    background: rgba(255,255,255,.04);
+    color: inherit;
+    background: rgba(128,128,128,.08);
   }
-  .pill:hover{border-color:rgba(255,255,255,.35)}
-  .pill:visited{color: rgba(255,255,255,0.9);}
+  .pill:hover{border-color:rgba(128,128,128,.75)}
+  .pill:visited{color: inherit;}
 
   details.paper-details{display:inline-block;margin:0;}
   details.paper-details > summary::-webkit-details-marker{display:none}
@@ -82,8 +82,8 @@ permalink: /Research/
     font-size: 0.85rem;
     line-height: 1.3;
     padding:.65rem .5rem;
-    border-left:3px solid rgba(255,255,255,.18);
-    background:rgba(255,255,255,.03);
+    border-left:3px solid rgba(128,128,128,.4);
+    background:rgba(128,128,128,.08);
     border-radius:10px;
     font-style: normal;
     display:block;
