@@ -96,6 +96,9 @@ permalink: /Research/
   /* Small screens */
   @media (max-width:600px){
     .paper-card{padding:.8rem}
+    /* keep the three section buttons on one line */
+    .research-nav{flex-wrap:nowrap;gap:.3rem;margin-top:.75rem}
+    .research-nav a{margin:0;padding:.35rem .4rem;white-space:nowrap;font-size:min(.75rem,2.6vw)}
   }
 </style>
 
