@@ -1,5 +1,6 @@
 @unpublished{mohammadi_wasserstein_equivalent_metric_2026,
   title    = {Toscani--Fourier Distance on Probability Measures: Wasserstein Control, Topological Equivalence on Model Classes, and Duality},
+  github   = {https://github.com/mehrdadmhmdi/Toscani_Metric},
   author   = {Mohammadi, Mehrdad},
   year     = {2026},
   url      = {https://arxiv.org/abs/2609.23163},
@@ -10,17 +11,18 @@
 }
 
 @unpublished{mohammadi_simpson_dating_errors_2026,
-  title    = {SILK: Shift-Invariant Landmark Kernels for Dynamic Risk Prediction with an Unknown Time Origin},
+  title    = {DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin},
+  github   = {https://github.com/mehrdadmhmdi/DReg},
   author   = {Mohammadi, Mehrdad and Simpson, Douglas G.},
   year     = {2026},
   status   = {under-review},
   topic    = {theory-and-methods},
-  abstract = {Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose Shift-Invariant Landmark Kernels (SILK), a modular calibration approach that uses biomarker histories to correct landmark age before modeling residual event risk. SILK aligns individual biomarker trajectories with age-indexed population templates through a weighted maximum mean discrepancy criterion, allowing robust prediction despite missing information about origin times. We establish theoretical properties including identifiability, consistency, and valid large-sample inference and demonstrate through simulations that SILK recovers much of the performance lost to timing error without incurring appreciable loss of efficiency when age is correctly measured. Application to the Multicenter AIDS Cohort Study shows substantial improvement over landmarking on the recorded clock at every disease-duration landmark, with the largest gains at intermediate durations. These results indicate that SILK is most valuable when the origin-time error substantially affects the prediction, and it neither helps nor hurts when the origin error is small.
-}
+  abstract = {Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and optimization error affect origin recovery and prediction. DReg avoids specifying a parametric longitudinal biomarker model. In simulations, it outperforms mixed-model landmarking, joint-model and machine-learning competitors in most settings, and nearly always when the mixed and joint models use misspecified longitudinal working models. In the Multicenter AIDS Cohort Study, calibrated landmarking substantially improves discrimination relative to landmarking on the recorded clock. The approach is most useful when origin-time error affects prediction and the biomarker history contains information about biological progression.}
 }
 
 @misc{mohammadi2026vectorvalued_drl_policy_evaluation,
   title         = {Vector-Valued Distributional Reinforcement Learning Policy Evaluation: A Hilbert Space Embedding Approach},
+  github   = {https://github.com/mehrdadmhmdi/ke-drl},
   shorttitle    = {Off-policy Distributional Reinforcement Learning},
   author        = {Mohammadi, Mehrdad and Zheng, Qi and Zhu, Ruoqing},
   year          = {2026},

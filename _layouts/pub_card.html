@@ -43,6 +43,12 @@
       <a class="pill" href="{{ entry.url }}" target="_blank" rel="noopener">Manuscript</a>
     {% elsif entry.eprint and (entry.archivePrefix == "arXiv" or entry.archiveprefix == "arXiv") %}
       <a class="pill" href="https://arxiv.org/abs/{{ entry.eprint }}" target="_blank" rel="noopener">Manuscript</a>
+    {% else %}
+      <span class="pill" title="Link coming soon">Manuscript</span>
+    {% endif %}
+
+    {% if entry.github %}
+      <a class="pill" href="{{ entry.github }}" target="_blank" rel="noopener">Github</a>
     {% endif %}
   </div>
 </div>
