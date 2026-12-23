@@ -49,6 +49,7 @@ permalink: /Software/
     font-size:.8rem;
   }
   .software-title{margin:0;font-size:.9rem;font-weight:500;line-height:1.35}
+  .software-title span{font-weight:400}
   .software-meta{margin:.25rem 0 0 0;opacity:.85;line-height:1.35}
   .software-links{margin:.55rem 0 0 0;display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
   .pill{
@@ -106,7 +107,7 @@ permalink: /Software/
 <section id="software-packages" class="software-section">
   <ul class="software-list">
     <li class="software-card">
-      <p class="software-title"><b>KE-DRL [python]: Kernel Embedding Distributional Reinforcement Learning</b></p>
+      <p class="software-title"><b>KE-DRL <span>[python]</span>: Kernel Embedding Distributional Reinforcement Learning</b></p>
 
       <div class="software-links">
         <details class="software-details">
@@ -117,7 +118,7 @@ permalink: /Software/
       </div>
     </li>
     <li class="software-card">
-      <p class="software-title"><b>DReg [R]: Distributional Registration for Dynamic Risk Prediction</b></p>
+      <p class="software-title"><b>DReg <span>[R]</span>: Distributional Registration for Dynamic Risk Prediction</b></p>
 
       <div class="software-links">
         <details class="software-details">
