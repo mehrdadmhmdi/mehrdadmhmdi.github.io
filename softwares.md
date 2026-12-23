@@ -50,44 +50,39 @@ permalink: /Software/
   }
   .software-title{margin:0;font-size:.9rem;font-weight:500;line-height:1.35}
   .software-meta{margin:.25rem 0 0 0;opacity:.85;line-height:1.35}
-  .software-links{margin:.55rem 0 0 0;display:flex;flex-wrap:wrap;gap:.45rem}
+  .software-links{margin:.55rem 0 0 0;display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
   .pill{
-    display:inline-block;
-    padding:.25rem .55rem;
-    border:1px solid rgba(0,0,0,.18);
+    display:inline-flex;
+    align-items:center;
+    padding:.28rem .6rem;
+    border:1px solid rgba(128,128,128,.4);
     border-radius:999px;
     text-decoration:none;
     font-size:.9rem;
+    background:rgba(128,128,128,.08);
   }
-  .pill:hover{border:1.5px solid rgba(0,0,0,.35)}
+  .pill:hover{border-color:rgba(128,128,128,.75)}
 
-  /* info button (details/summary) */
-  details.software-details{margin-top:.55rem}
+  /* info button (details/summary); its text follows the buttons, so opening it does not move them */
   details.software-details > summary{
     list-style:none;
     cursor:pointer;
-    display:inline-flex;
-    align-items:center;
-    gap:.45rem;
     color: rgba(255,95,5,.92);
-    padding:.28rem .6rem;
-    border:1px solid rgba(0,0,0,.18);
-    border-radius:10px;
     user-select:none;
-    font-size:.95rem;
   }
   details.software-details > summary::-webkit-details-marker{display:none}
-  details.software-details[open] > summary{border-color:rgba(0,0,0,.35)}
   .software-info{
-    margin:.55rem 0 0 0;
-    font-size: 0.85rem;   /* change this */
+    display:none;
+    flex:0 0 100%;
+    box-sizing:border-box;
+    font-size: 0.85rem;
     line-height: 1.3;
     padding:.65rem .5rem;
-    border-left:3px solid rgba(0,0,0,.18);
-    background:rgba(0,0,0,.03);
+    border-left:3px solid rgba(128,128,128,.4);
+    background:rgba(128,128,128,.08);
     border-radius:10px;
-    font-style: normal
   }
+  .software-details[open] ~ .software-info{display:block}
 
   /* icons */
   .icon-link + .icon-link{display:inline-flex;align-items:center;gap:.4rem;margin-left:1.1rem;}
@@ -111,38 +106,26 @@ permalink: /Software/
 <section id="software-packages" class="software-section">
   <ul class="software-list">
     <li class="software-card">
-      <p class="software-title"><b>Kernel Embedding Distributional Reinforcement Learning (KE-DRL)</b></p>
+      <p class="software-title"><b>KE-DRL [python]: Kernel Embedding Distributional Reinforcement Learning</b></p>
 
-      <details class="software-details">
-        <summary>Info</summary>
-        <div class="software-info">
-          <b>Offline Multi-Dimensional Distributional RL - RKHS Mean Embedding Estimation<br>
-          Works on Linux/macOS/Windows (requires GPU, Python ≥3.10, git, and pip).</b>
-
-          <div class="software-links">
-            <a class="pill" href="https://github.com/mehrdadmhmdi/ke-drl" target="_blank" rel="noopener noreferrer">
-              KE-DRL Repository
-            </a>
-          </div>
-        </div>
-      </details>
+      <div class="software-links">
+        <details class="software-details">
+          <summary class="pill">Info</summary>
+        </details>
+        <a class="pill" href="https://github.com/mehrdadmhmdi/ke-drl" target="_blank" rel="noopener noreferrer">KE-DRL Repository</a>
+        <div class="software-info">Works on Linux/macOS/Windows (requires GPU, Python ≥3.10, git, and pip).</div>
+      </div>
     </li>
     <li class="software-card">
-      <p class="software-title"><b>Distributional Registration for Dynamic Risk Prediction (DReg)</b></p>
+      <p class="software-title"><b>DReg [R]: Distributional Registration for Dynamic Risk Prediction</b></p>
 
-      <details class="software-details">
-        <summary>Info</summary>
-        <div class="software-info">
-          <b>Dynamic Risk Prediction with an Unknown Time Origin - Biomarker-Based Age Calibration<br>
-          R package (requires R ≥3.5.0).</b>
-
-          <div class="software-links">
-            <a class="pill" href="https://github.com/mehrdadmhmdi/DReg" target="_blank" rel="noopener noreferrer">
-              DReg Repository
-            </a>
-          </div>
-        </div>
-      </details>
+      <div class="software-links">
+        <details class="software-details">
+          <summary class="pill">Info</summary>
+        </details>
+        <a class="pill" href="https://github.com/mehrdadmhmdi/DReg" target="_blank" rel="noopener noreferrer">DReg Repository</a>
+        <div class="software-info">R package (requires R ≥3.5.0).</div>
+      </div>
     </li>
   </ul>
 </section>
