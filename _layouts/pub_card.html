@@ -36,7 +36,6 @@
     {% if entry.abstract %}
       <details class="paper-details">
         <summary class="pill">Abstract</summary>
-        <div class="paper-abstract">{{ entry.abstract }}</div>
       </details>
     {% endif %}
 
@@ -50,6 +49,11 @@
 
     {% if entry.github %}
       <a class="pill" href="{{ entry.github }}" target="_blank" rel="noopener">Github</a>
+    {% endif %}
+
+    {% comment %} After the buttons, so opening it does not move them {% endcomment %}
+    {% if entry.abstract %}
+      <div class="paper-abstract">{{ entry.abstract }}</div>
     {% endif %}
   </div>
 </div>

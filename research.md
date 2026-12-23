@@ -78,7 +78,8 @@ permalink: /Research/
   details.paper-details > summary::-webkit-details-marker{display:none}
 
   .paper-abstract{
-    margin:.55rem 0 0 0;
+    flex:0 0 100%;
+    box-sizing:border-box;
     font-size: 0.85rem;
     line-height: 1.3;
     padding:.65rem .5rem;
@@ -86,8 +87,9 @@ permalink: /Research/
     background:rgba(128,128,128,.08);
     border-radius:10px;
     font-style: normal;
-    display:block;
+    display:none;
   }
+  .paper-details[open] ~ .paper-abstract{display:block}
 
   /* icons */
   .icon-link + .icon-link{display:inline-flex;align-items:center;gap:.4rem;margin-left:1.1rem;}
