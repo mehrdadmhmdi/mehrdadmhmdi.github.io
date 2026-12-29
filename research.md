@@ -106,7 +106,7 @@ permalink: /Research/
 
 <div class="research-page">
 
-<p class="research-tagline"><strong>Statistical Learning, Reinforcement Learning, Reproducing Kernel Hilbert Spaces, Non-parametric Statistics, Machine Learning and Statistics Applications</strong></p>
+<p class="research-tagline"><strong>Reproducing Kernel Hilbert Spaces, Non-parametric Statistics, Dynamic Risk Prediction, Statistical Learning, Reinforcement Learning<br>Machine Learning and Statistics in Quantitative Cell Biology and Biomedical Applications</strong></p>
 
 <a class="icon-link" href="https://github.com/mehrdadmhmdi" target="_blank" rel="noopener">
   <svg class="icon" aria-hidden="true">
